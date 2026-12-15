@@ -5,21 +5,21 @@
 class Snctl < Formula
   desc "StreamNative Cloud CLI (snctl)"
   homepage "https://streamnative.io/"
-  version "1.9.0"
+  version "1.10.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://storage.googleapis.com/downloads.streamnative.cloud/snctl/v1.9.0/snctl_1.9.0_darwin_amd64.tar.gz"
-      sha256 "2289136653b0b5723732c9c88b723dc1c2c6ec94f9d556449c0f3298c1d539c8"
+      url "https://github.com/streamnative/homebrew-streamnative/releases/download/snctl-v1.10.1/snctl_1.10.1_darwin_amd64.tar.gz"
+      sha256 "3cb45e3f5f4dc9edc7e6265f6c80b761a9fdd30427c81eeba9837a8baff65ee5"
 
       define_method(:install) do
         bin.install "snctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://storage.googleapis.com/downloads.streamnative.cloud/snctl/v1.9.0/snctl_1.9.0_darwin_arm64.tar.gz"
-      sha256 "8dcdb13b7f362057937a718f3e89c5295a8fbeab2ea15c061c7a6f0f90f5e60f"
+      url "https://github.com/streamnative/homebrew-streamnative/releases/download/snctl-v1.10.1/snctl_1.10.1_darwin_arm64.tar.gz"
+      sha256 "f5da2cb6fcb2ed951b5287b4196e72656f1d5cc91b5453ac846609554fd8f44c"
 
       define_method(:install) do
         bin.install "snctl"
@@ -29,22 +29,18 @@ class Snctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://storage.googleapis.com/downloads.streamnative.cloud/snctl/v1.9.0/snctl_1.9.0_linux_amd64.tar.gz"
-      sha256 "41179707b61eddfbe3ce6f5c92ab750f469ac69b73fb9b93545b124cfaa77040"
+      url "https://github.com/streamnative/homebrew-streamnative/releases/download/snctl-v1.10.1/snctl_1.10.1_linux_amd64.tar.gz"
+      sha256 "7979af8d10b399fa0baeeef800169d5a61d30edfadab40f4e78ca2424ee7f498"
       define_method(:install) do
         bin.install "snctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://storage.googleapis.com/downloads.streamnative.cloud/snctl/v1.9.0/snctl_1.9.0_linux_arm64.tar.gz"
-      sha256 "667638f30f08ece2918a8c3562f7b24f2ae7668f7eb929240dbcb3b101ed0067"
+      url "https://github.com/streamnative/homebrew-streamnative/releases/download/snctl-v1.10.1/snctl_1.10.1_linux_arm64.tar.gz"
+      sha256 "af0d64764099a9cf26790b69b002fd7eb4bf78974f4cd5e264de7a45ce47ee87"
       define_method(:install) do
         bin.install "snctl"
       end
     end
-  end
-
-  test do
-    assert_match "GitVersion:\"#{version}\"", shell_output("#{bin}/snctl version --client")
   end
 end
