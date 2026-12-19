@@ -1,27 +1,32 @@
+# typed: false
+# frozen_string_literal: true
+
+# Rendered by streamnative/oss-release (SNIP-198) from templates/homebrew/pulsarctl.rb. Do not edit by hand.
 class Pulsarctl < Formula
   desc "CLI for Apache Pulsar written in golang"
   homepage "https://streamnative.io/"
+  version "5.0.0.4"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/streamnative/pulsarctl/releases/download/v4.1.3.4/pulsarctl-amd64-darwin.tar.gz"
-      sha256 "d83441a5fc9dd2adf9ab0cf4205393ae0cac463355d841fa8dffd0813e23ad3c"
+      url "https://github.com/streamnative/pulsarctl/releases/download/v5.0.0.4/pulsarctl-amd64-darwin.tar.gz"
+      sha256 "5add53b3b810f6669add548acbaef3b378cd0d51ba581cf5699f6d5f5be1b40c"
     end
     on_arm do
-      url "https://github.com/streamnative/pulsarctl/releases/download/v4.1.3.4/pulsarctl-arm64-darwin.tar.gz"
-      sha256 "ec8eb528d03f0dbf2db92aa7b2b89c5e62f3d7e8fa8f571e223f745c366bc2d0"
+      url "https://github.com/streamnative/pulsarctl/releases/download/v5.0.0.4/pulsarctl-arm64-darwin.tar.gz"
+      sha256 "8bae3aa5e32de071de58f8ff9b47c3a0114c5b9ff866d04c7c7aab4df55be7bd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/streamnative/pulsarctl/releases/download/v4.1.3.4/pulsarctl-amd64-linux.tar.gz"
-      sha256 "3f433ec2ed8be3e7f853f968697b4825ba97e96acf9725a61d833a79cef7ed64"
+      url "https://github.com/streamnative/pulsarctl/releases/download/v5.0.0.4/pulsarctl-amd64-linux.tar.gz"
+      sha256 "b3897ae3c7694989d1b64e06cd04a35abc1735629c922dcd98f00796340c733f"
     end
     on_arm do
-      url "https://github.com/streamnative/pulsarctl/releases/download/v4.1.3.4/pulsarctl-arm64-linux.tar.gz"
-      sha256 "f4beb13f954cb1122082c4c04e55aacf4b3d2172ebb23ae8ada0f4af015815a3"
+      url "https://github.com/streamnative/pulsarctl/releases/download/v5.0.0.4/pulsarctl-arm64-linux.tar.gz"
+      sha256 "60563689c0eec0275f2dcf573ece3b8f358ea997598e5a498f707229e68fd688"
     end
   end
 
